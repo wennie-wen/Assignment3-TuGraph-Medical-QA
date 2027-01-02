@@ -1,0 +1,23 @@
+{
+  "schema": {
+    "model": [
+      "deepseek-flash"
+    ],
+    "batches": 15,
+    "tokens": 12502
+  },
+  "blind": {
+    "model": [
+      "deepseek-flash"
+    ],
+    "batches": 15,
+    "tokens": 10717
+  },
+  "vocab": {
+    "model": [
+      "deepseek-flash"
+    ],
+    "batches": 15,
+    "tokens": 11767
+  }
+}

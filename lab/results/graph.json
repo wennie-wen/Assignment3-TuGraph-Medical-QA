@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "Symptom": 62,
+    "Drug": 54,
+    "Examination": 34,
+    "Disease": 17,
+    "HAS_SYMPTOM": 73,
+    "MENTIONS_DRUG": 57,
+    "MENTIONS_EXAM": 43,
+    "ASSOCIATED_WITH": 13
+  },
+  "pre_review": 274,
+  "removed": 58,
+  "mentions": 216,
+  "edges": 186,
+  "covered": 82,
+  "multi": 19,
+  "max_support": 4,
+  "nodes": 167
+}

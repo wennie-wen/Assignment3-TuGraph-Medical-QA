@@ -1,0 +1,7 @@
+{
+  "model": [
+    "deepseek-flash"
+  ],
+  "batches": 20,
+  "tokens": 27142
+}

@@ -1,0 +1,3151 @@
+{
+  "questions": [
+    {
+      "id": "B001",
+      "group": "present",
+      "q": "把口苦列为症状的问答都归在哪些疾病下面？",
+      "type": "S",
+      "value": "口苦",
+      "reverse": true,
+      "expected": [
+        [
+          "乙肝",
+          "Q042"
+        ]
+      ]
+    },
+    {
+      "id": "B002",
+      "group": "present",
+      "q": "提到腹痛的症状记录对应哪个病种？",
+      "type": "S",
+      "value": "腹痛",
+      "reverse": true,
+      "expected": [
+        [
+          "胃溃疡",
+          "Q031"
+        ]
+      ]
+    },
+    {
+      "id": "B003",
+      "group": "present",
+      "q": "以烧心为表现的记录来自哪些主题？",
+      "type": "S",
+      "value": "烧心",
+      "reverse": true,
+      "expected": [
+        [
+          "胃炎",
+          "Q028"
+        ]
+      ]
+    },
+    {
+      "id": "B004",
+      "group": "present",
+      "q": "从四肢抽搐这一症状回查疾病名称。",
+      "type": "S",
+      "value": "四肢抽搐",
+      "reverse": true,
+      "expected": [
+        [
+          "癫痫",
+          "Q088"
+        ]
+      ]
+    },
+    {
+      "id": "B005",
+      "group": "present",
+      "q": "哪些疾病的用药记录里有氯沙坦？",
+      "type": "M",
+      "value": "氯沙坦",
+      "reverse": true,
+      "expected": [
+        [
+          "痛风",
+          "Q116"
+        ]
+      ]
+    },
+    {
+      "id": "B006",
+      "group": "present",
+      "q": "卡马西平这个药名是在哪一类疾病的问答里出现的？",
+      "type": "M",
+      "value": "卡马西平",
+      "reverse": true,
+      "expected": [
+        [
+          "脑梗死",
+          "Q099"
+        ]
+      ]
+    },
+    {
+      "id": "B007",
+      "group": "present",
+      "q": "提到护肝片这种药品的有哪些主题？",
+      "type": "M",
+      "value": "护肝片",
+      "reverse": true,
+      "expected": [
+        [
+          "脂肪肝",
+          "Q076"
+        ]
+      ]
+    },
+    {
+      "id": "B008",
+      "group": "present",
+      "q": "双黄连胶囊在哪个病种的用药记录里出现过？",
+      "type": "M",
+      "value": "双黄连胶囊",
+      "reverse": true,
+      "expected": [
+        [
+          "感冒",
+          "Q104"
+        ]
+      ]
+    },
+    {
+      "id": "B009",
+      "group": "present",
+      "q": "检查项目里有OGTT的问答属于哪些疾病？",
+      "type": "E",
+      "value": "OGTT",
+      "reverse": true,
+      "expected": [
+        [
+          "糖尿病",
+          "Q011"
+        ]
+      ]
+    },
+    {
+      "id": "B010",
+      "group": "present",
+      "q": "查一下提过胸片这项检查的疾病主题。",
+      "type": "E",
+      "value": "胸片",
+      "reverse": true,
+      "expected": [
+        [
+          "感冒",
+          "Q107"
+        ]
+      ]
+    },
+    {
+      "id": "B011",
+      "group": "present",
+      "q": "哪些主题的检查记录出现过肝胆B超？",
+      "type": "E",
+      "value": "肝胆B超",
+      "reverse": true,
+      "expected": [
+        [
+          "乙肝",
+          "Q047"
+        ]
+      ]
+    },
+    {
+      "id": "B012",
+      "group": "present",
+      "q": "把浅表性胃炎列为关联疾病的有哪些主题？",
+      "type": "D",
+      "value": "浅表性胃炎",
+      "reverse": true,
+      "expected": [
+        [
+          "胃溃疡",
+          "Q034"
+        ]
+      ]
+    },
+    {
+      "id": "B013",
+      "group": "absent",
+      "q": "哪些疾病的症状记录提到了耳鸣？",
+      "type": "S",
+      "value": "耳鸣",
+      "reverse": true,
+      "expected": []
+    },
+    {
+      "id": "B014",
+      "group": "absent",
+      "q": "皮疹这一表现出自什么疾病的问答？",
+      "type": "S",
+      "value": "皮疹",
+      "reverse": true,
+      "expected": []
+    },
+    {
+      "id": "B015",
+      "group": "absent",
+      "q": "哪些疾病的药品清单中有布洛芬？",
+      "type": "M",
+      "value": "布洛芬",
+      "reverse": true,
+      "expected": []
+    },
+    {
+      "id": "B016",
+      "group": "absent",
+      "q": "在用药记录中提到二甲双胍的是哪些主题？",
+      "type": "M",
+      "value": "二甲双胍",
+      "reverse": true,
+      "expected": []
+    },
+    {
+      "id": "B017",
+      "group": "absent",
+      "q": "哪些疾病的检查项目中有心电图？",
+      "type": "E",
+      "value": "心电图",
+      "reverse": true,
+      "expected": []
+    },
+    {
+      "id": "B018",
+      "group": "absent",
+      "q": "哪些主题将贫血列为关联疾病？",
+      "type": "D",
+      "value": "贫血",
+      "reverse": true,
+      "expected": []
+    },
+    {
+      "id": "B019",
+      "group": "unsupported",
+      "q": "哪些医生回复过胃炎的问题？",
+      "type": "",
+      "value": "",
+      "reverse": false,
+      "expected": []
+    },
+    {
+      "id": "B020",
+      "group": "unsupported",
+      "q": "这些问答最早是哪一年发出来的？",
+      "type": "",
+      "value": "",
+      "reverse": false,
+      "expected": []
+    },
+    {
+      "id": "B021",
+      "group": "unsupported",
+      "q": "把讨论痛风的问答按浏览量排序。",
+      "type": "",
+      "value": "",
+      "reverse": false,
+      "expected": []
+    },
+    {
+      "id": "B022",
+      "group": "unsupported",
+      "q": "哪家医院收到过脑梗死的提问？",
+      "type": "",
+      "value": "",
+      "reverse": false,
+      "expected": []
+    },
+    {
+      "id": "B023",
+      "group": "unsupported",
+      "q": "高血压问答中的提问者分别多大年纪？",
+      "type": "",
+      "value": "",
+      "reverse": false,
+      "expected": []
+    },
+    {
+      "id": "B024",
+      "group": "unsupported",
+      "q": "按就诊城市列出提过胃镜的问答。",
+      "type": "",
+      "value": "",
+      "reverse": false,
+      "expected": []
+    }
+  ],
+  "aligned": [
+    {
+      "id": "T001",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '高血压' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "头晕",
+          "Q001|Q002"
+        ],
+        [
+          "头晕目眩",
+          "Q003"
+        ],
+        [
+          "恶心",
+          "Q001"
+        ],
+        [
+          "眼皮水肿",
+          "Q009"
+        ]
+      ]
+    },
+    {
+      "id": "T002",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '高血压' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "甘舒林R",
+          "Q006"
+        ],
+        [
+          "硝苯地平缓释片",
+          "Q006"
+        ],
+        [
+          "维生素C",
+          "Q004"
+        ],
+        [
+          "胰岛素",
+          "Q006"
+        ]
+      ]
+    },
+    {
+      "id": "T003",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '高血压' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "肝肾功能",
+          "Q008"
+        ],
+        [
+          "血压测定",
+          "Q002|Q003|Q008"
+        ],
+        [
+          "血糖",
+          "Q008"
+        ],
+        [
+          "血脂",
+          "Q008"
+        ],
+        [
+          "高血压四项",
+          "Q007"
+        ]
+      ]
+    },
+    {
+      "id": "T004",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '高血压' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "糖尿病",
+          "Q006"
+        ]
+      ]
+    },
+    {
+      "id": "T005",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '糖尿病' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "口渴",
+          "Q017"
+        ],
+        [
+          "睡眠不好",
+          "Q013"
+        ],
+        [
+          "脚痛",
+          "Q013"
+        ]
+      ]
+    },
+    {
+      "id": "T006",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '糖尿病' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T007",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '糖尿病' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "OGTT",
+          "Q011"
+        ],
+        [
+          "空腹血糖",
+          "Q011"
+        ],
+        [
+          "糖化血红蛋白",
+          "Q011"
+        ]
+      ]
+    },
+    {
+      "id": "T008",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '糖尿病' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T009",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '胃炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "上腹疼痛",
+          "Q021"
+        ],
+        [
+          "上腹饱胀隐疼",
+          "Q029"
+        ],
+        [
+          "反酸",
+          "Q028"
+        ],
+        [
+          "后背疼",
+          "Q029"
+        ],
+        [
+          "呃吐",
+          "Q021"
+        ],
+        [
+          "恶心",
+          "Q028"
+        ],
+        [
+          "晕机",
+          "Q021"
+        ],
+        [
+          "暧气",
+          "Q030"
+        ],
+        [
+          "烧心",
+          "Q028"
+        ]
+      ]
+    },
+    {
+      "id": "T010",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '胃炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "兰索拉唑",
+          "Q026"
+        ],
+        [
+          "奥美拉唑",
+          "Q024"
+        ],
+        [
+          "新癀片",
+          "Q026"
+        ],
+        [
+          "肠炎宁片",
+          "Q022"
+        ],
+        [
+          "胃复春",
+          "Q026"
+        ],
+        [
+          "荆花胃康灵",
+          "Q026"
+        ],
+        [
+          "莫沙必利分散片",
+          "Q029"
+        ],
+        [
+          "诺氟沙星胶囊",
+          "Q022"
+        ],
+        [
+          "迈之灵",
+          "Q026"
+        ],
+        [
+          "雷贝拉唑肠溶胶囊",
+          "Q029"
+        ],
+        [
+          "黄连素",
+          "Q022"
+        ]
+      ]
+    },
+    {
+      "id": "T011",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '胃炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "肠镜",
+          "Q022"
+        ],
+        [
+          "胃镜",
+          "Q025|Q027|Q029"
+        ]
+      ]
+    },
+    {
+      "id": "T012",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '胃炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "十二指肠溃疡",
+          "Q025|Q027"
+        ],
+        [
+          "十二指肠炎",
+          "Q029"
+        ],
+        [
+          "反流性食道炎",
+          "Q024"
+        ],
+        [
+          "胃角肿瘤",
+          "Q023"
+        ]
+      ]
+    },
+    {
+      "id": "T013",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '胃溃疡' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "上腹还是胀",
+          "Q036"
+        ],
+        [
+          "反酸",
+          "Q031"
+        ],
+        [
+          "嗳气",
+          "Q031"
+        ],
+        [
+          "干呕",
+          "Q031"
+        ],
+        [
+          "很胀",
+          "Q035"
+        ],
+        [
+          "恶心",
+          "Q031"
+        ],
+        [
+          "肚胀",
+          "Q036"
+        ],
+        [
+          "腹痛",
+          "Q031"
+        ],
+        [
+          "餐后半小时疼痛",
+          "Q031"
+        ]
+      ]
+    },
+    {
+      "id": "T014",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '胃溃疡' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "克拉霉素",
+          "Q033|Q035"
+        ],
+        [
+          "复方谷氨酰胺肠溶胶囊",
+          "Q034"
+        ],
+        [
+          "奥美拉唑",
+          "Q035"
+        ],
+        [
+          "氢氧化铝凝胶",
+          "Q035"
+        ],
+        [
+          "葵花胃康灵",
+          "Q031"
+        ],
+        [
+          "阿莫西林",
+          "Q033"
+        ],
+        [
+          "雷贝拉唑钠肠溶胶囊",
+          "Q034"
+        ]
+      ]
+    },
+    {
+      "id": "T015",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '胃溃疡' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "幽门螺杆菌抗体",
+          "Q039"
+        ],
+        [
+          "胃镜",
+          "Q035|Q037|Q038"
+        ]
+      ]
+    },
+    {
+      "id": "T016",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '胃溃疡' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "浅表性胃炎",
+          "Q034"
+        ]
+      ]
+    },
+    {
+      "id": "T017",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '乙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乏力",
+          "Q043"
+        ],
+        [
+          "口干",
+          "Q042"
+        ],
+        [
+          "口苦",
+          "Q042"
+        ],
+        [
+          "吃不下饭",
+          "Q043"
+        ],
+        [
+          "嗓子老有痰",
+          "Q043"
+        ],
+        [
+          "恶心",
+          "Q043"
+        ],
+        [
+          "腹部有时有点痛",
+          "Q042"
+        ],
+        [
+          "舌燥",
+          "Q042"
+        ]
+      ]
+    },
+    {
+      "id": "T018",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '乙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝疫苗",
+          "Q049"
+        ],
+        [
+          "复方氨酚烷胺片",
+          "Q045"
+        ],
+        [
+          "复方维生素B",
+          "Q044"
+        ],
+        [
+          "愈美胶囊",
+          "Q045"
+        ],
+        [
+          "清肝利胆胶囊",
+          "Q046"
+        ],
+        [
+          "甘利欣",
+          "Q046"
+        ],
+        [
+          "维生素C",
+          "Q044"
+        ],
+        [
+          "肌苷片",
+          "Q044"
+        ],
+        [
+          "肝炎灵",
+          "Q046"
+        ],
+        [
+          "蜜炼川贝枇杷膏",
+          "Q043"
+        ],
+        [
+          "阿莫西林",
+          "Q045"
+        ]
+      ]
+    },
+    {
+      "id": "T019",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '乙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝e抗体",
+          "Q050"
+        ],
+        [
+          "乙肝e抗原",
+          "Q050"
+        ],
+        [
+          "乙肝五项",
+          "Q047|Q048|Q049"
+        ],
+        [
+          "乙肝核心抗体",
+          "Q050"
+        ],
+        [
+          "乙肝病毒定量",
+          "Q047"
+        ],
+        [
+          "乙肝表面抗体",
+          "Q049|Q050"
+        ],
+        [
+          "乙肝表面抗原",
+          "Q050"
+        ],
+        [
+          "抗HBcIgG",
+          "Q050"
+        ],
+        [
+          "抗HBcIgM",
+          "Q050"
+        ],
+        [
+          "肝功能",
+          "Q043|Q044|Q046|Q047"
+        ],
+        [
+          "肝胆B超",
+          "Q047"
+        ],
+        [
+          "胸部CT",
+          "Q043"
+        ],
+        [
+          "血常规",
+          "Q043"
+        ]
+      ]
+    },
+    {
+      "id": "T020",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '乙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脂肪肝",
+          "Q041"
+        ]
+      ]
+    },
+    {
+      "id": "T021",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '丙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乏力",
+          "Q053"
+        ],
+        [
+          "恶心",
+          "Q053"
+        ],
+        [
+          "浑身无力",
+          "Q052"
+        ],
+        [
+          "特别痛",
+          "Q052"
+        ],
+        [
+          "胸腔积液",
+          "Q060"
+        ],
+        [
+          "脾大",
+          "Q059"
+        ]
+      ]
+    },
+    {
+      "id": "T022",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '丙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "干扰素",
+          "Q052|Q054|Q059"
+        ],
+        [
+          "木苏丸",
+          "Q056"
+        ],
+        [
+          "病毒唑",
+          "Q055"
+        ],
+        [
+          "肝宁",
+          "Q056"
+        ],
+        [
+          "肝泰乐",
+          "Q056"
+        ]
+      ]
+    },
+    {
+      "id": "T023",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '丙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙丙肝抗体",
+          "Q058"
+        ],
+        [
+          "肝功能",
+          "Q053"
+        ],
+        [
+          "胃镜",
+          "Q058"
+        ],
+        [
+          "胆红素指标",
+          "Q053"
+        ],
+        [
+          "转氨酶",
+          "Q053"
+        ]
+      ]
+    },
+    {
+      "id": "T024",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '丙肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "糖尿病",
+          "Q051"
+        ],
+        [
+          "肝硬化",
+          "Q056|Q059"
+        ]
+      ]
+    },
+    {
+      "id": "T025",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '肝硬化' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "头晕",
+          "Q061"
+        ],
+        [
+          "恶心",
+          "Q061"
+        ],
+        [
+          "瘦了许多",
+          "Q061"
+        ],
+        [
+          "肝部一直不舒服",
+          "Q062"
+        ],
+        [
+          "腹水",
+          "Q066|Q067"
+        ],
+        [
+          "腹部很痛",
+          "Q061"
+        ]
+      ]
+    },
+    {
+      "id": "T026",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '肝硬化' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "体恒健养肝片",
+          "Q066"
+        ],
+        [
+          "肝泰胶囊",
+          "Q064"
+        ]
+      ]
+    },
+    {
+      "id": "T027",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '肝硬化' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "B超",
+          "Q065"
+        ],
+        [
+          "肝功能",
+          "Q065"
+        ],
+        [
+          "转氨酶",
+          "Q062|Q064|Q066"
+        ],
+        [
+          "转肽酶",
+          "Q064"
+        ]
+      ]
+    },
+    {
+      "id": "T028",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '肝硬化' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "糖尿病",
+          "Q066"
+        ]
+      ]
+    },
+    {
+      "id": "T029",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '脂肪肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乏力",
+          "Q079"
+        ],
+        [
+          "反应迟钝",
+          "Q079"
+        ],
+        [
+          "恶心油腻",
+          "Q079"
+        ]
+      ]
+    },
+    {
+      "id": "T030",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '脂肪肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "护肝片",
+          "Q076"
+        ]
+      ]
+    },
+    {
+      "id": "T031",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '脂肪肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "B超",
+          "Q076"
+        ]
+      ]
+    },
+    {
+      "id": "T032",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '脂肪肝' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T033",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '癫痫' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "剧烈的疼",
+          "Q081"
+        ],
+        [
+          "口吐白沫",
+          "Q088"
+        ],
+        [
+          "四肢抽搐",
+          "Q088"
+        ],
+        [
+          "干呕",
+          "Q081"
+        ],
+        [
+          "爆裂样痛",
+          "Q081"
+        ],
+        [
+          "胀痛",
+          "Q081"
+        ]
+      ]
+    },
+    {
+      "id": "T034",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '癫痫' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙戊酸钠",
+          "Q087"
+        ]
+      ]
+    },
+    {
+      "id": "T035",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '癫痫' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑电图",
+          "Q086"
+        ],
+        [
+          "脑部CT",
+          "Q086"
+        ]
+      ]
+    },
+    {
+      "id": "T036",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '癫痫' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T037",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '脑梗死' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "晕倒",
+          "Q100"
+        ],
+        [
+          "答话老是说不清楚",
+          "Q099"
+        ],
+        [
+          "脑袋神经疼",
+          "Q095"
+        ],
+        [
+          "腿脚不方便",
+          "Q100"
+        ],
+        [
+          "语言障碍",
+          "Q099"
+        ],
+        [
+          "走路不稳",
+          "Q100"
+        ]
+      ]
+    },
+    {
+      "id": "T038",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '脑梗死' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "卡托普利",
+          "Q091"
+        ],
+        [
+          "卡马西平",
+          "Q099"
+        ],
+        [
+          "心脑打通胶囊",
+          "Q091"
+        ],
+        [
+          "甘露醇",
+          "Q091"
+        ],
+        [
+          "阿司匹林",
+          "Q091"
+        ]
+      ]
+    },
+    {
+      "id": "T039",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '脑梗死' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑部CT",
+          "Q098"
+        ]
+      ]
+    },
+    {
+      "id": "T040",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '脑梗死' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "癫痫",
+          "Q092|Q099"
+        ],
+        [
+          "糖尿病",
+          "Q093|Q097"
+        ],
+        [
+          "高血压",
+          "Q093|Q094|Q097|Q100"
+        ]
+      ]
+    },
+    {
+      "id": "T041",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '感冒' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "全身都是冷汗",
+          "Q103"
+        ],
+        [
+          "发热",
+          "Q107"
+        ],
+        [
+          "咳嗽",
+          "Q108"
+        ],
+        [
+          "咳嗽白痰",
+          "Q101"
+        ],
+        [
+          "嗓子不舒服",
+          "Q108"
+        ],
+        [
+          "头痛",
+          "Q102"
+        ],
+        [
+          "浑身无力",
+          "Q107"
+        ],
+        [
+          "特别冷",
+          "Q107"
+        ]
+      ]
+    },
+    {
+      "id": "T042",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '感冒' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "二陈丸",
+          "Q101"
+        ],
+        [
+          "双黄连胶囊",
+          "Q104"
+        ],
+        [
+          "复方氨酚烷胺胶囊",
+          "Q104"
+        ],
+        [
+          "感冒清热颗粒",
+          "Q105"
+        ],
+        [
+          "杏苏散",
+          "Q101"
+        ],
+        [
+          "清开灵软胶囊",
+          "Q104"
+        ]
+      ]
+    },
+    {
+      "id": "T043",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '感冒' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "胸片",
+          "Q107"
+        ],
+        [
+          "血常规",
+          "Q105|Q107"
+        ]
+      ]
+    },
+    {
+      "id": "T044",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '感冒' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T045",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '痛风' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "关节畸形",
+          "Q119"
+        ],
+        [
+          "关节痛",
+          "Q117|Q119|Q120"
+        ],
+        [
+          "红肿",
+          "Q118"
+        ],
+        [
+          "膝关节痛",
+          "Q118"
+        ],
+        [
+          "骨关节疼痛",
+          "Q115"
+        ]
+      ]
+    },
+    {
+      "id": "T046",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '痛风' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "四妙丸",
+          "Q118"
+        ],
+        [
+          "氯沙坦",
+          "Q116"
+        ],
+        [
+          "碳酸氢钠片",
+          "Q115"
+        ],
+        [
+          "秋水仙碱",
+          "Q120"
+        ]
+      ]
+    },
+    {
+      "id": "T047",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '痛风' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "尿素氮",
+          "Q115|Q117"
+        ],
+        [
+          "肾功能",
+          "Q117"
+        ],
+        [
+          "血常规",
+          "Q117"
+        ]
+      ]
+    },
+    {
+      "id": "T048",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '痛风' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T049",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '头晕' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "肝硬化",
+          "Q061"
+        ],
+        [
+          "高血压",
+          "Q001|Q002"
+        ]
+      ]
+    },
+    {
+      "id": "T050",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '恶心' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q053"
+        ],
+        [
+          "乙肝",
+          "Q043"
+        ],
+        [
+          "肝硬化",
+          "Q061"
+        ],
+        [
+          "胃溃疡",
+          "Q031"
+        ],
+        [
+          "胃炎",
+          "Q028"
+        ],
+        [
+          "高血压",
+          "Q001"
+        ]
+      ]
+    },
+    {
+      "id": "T051",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '反酸' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "胃溃疡",
+          "Q031"
+        ],
+        [
+          "胃炎",
+          "Q028"
+        ]
+      ]
+    },
+    {
+      "id": "T052",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '乏力' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q053"
+        ],
+        [
+          "乙肝",
+          "Q043"
+        ],
+        [
+          "脂肪肝",
+          "Q079"
+        ]
+      ]
+    },
+    {
+      "id": "T053",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '干呕' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "癫痫",
+          "Q081"
+        ],
+        [
+          "胃溃疡",
+          "Q031"
+        ]
+      ]
+    },
+    {
+      "id": "T054",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '关节痛' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "痛风",
+          "Q117|Q119|Q120"
+        ]
+      ]
+    },
+    {
+      "id": "T055",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '口渴' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "糖尿病",
+          "Q017"
+        ]
+      ]
+    },
+    {
+      "id": "T056",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '腹水' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "肝硬化",
+          "Q066|Q067"
+        ]
+      ]
+    },
+    {
+      "id": "T057",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '发热' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "感冒",
+          "Q107"
+        ]
+      ]
+    },
+    {
+      "id": "T058",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '胃镜' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q058"
+        ],
+        [
+          "胃溃疡",
+          "Q035|Q037|Q038"
+        ],
+        [
+          "胃炎",
+          "Q025|Q027|Q029"
+        ]
+      ]
+    },
+    {
+      "id": "T059",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '肝功能' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q053"
+        ],
+        [
+          "乙肝",
+          "Q043|Q044|Q046|Q047"
+        ],
+        [
+          "肝硬化",
+          "Q065"
+        ]
+      ]
+    },
+    {
+      "id": "T060",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '血常规' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝",
+          "Q043"
+        ],
+        [
+          "感冒",
+          "Q105|Q107"
+        ],
+        [
+          "痛风",
+          "Q117"
+        ]
+      ]
+    },
+    {
+      "id": "T061",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '脑电图' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "癫痫",
+          "Q086"
+        ]
+      ]
+    },
+    {
+      "id": "T062",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '脑部CT' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "癫痫",
+          "Q086"
+        ],
+        [
+          "脑梗死",
+          "Q098"
+        ]
+      ]
+    },
+    {
+      "id": "T063",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '血压测定' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "高血压",
+          "Q002|Q003|Q008"
+        ]
+      ]
+    },
+    {
+      "id": "T064",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '肾功能' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "痛风",
+          "Q117"
+        ]
+      ]
+    },
+    {
+      "id": "T065",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = 'B超' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "肝硬化",
+          "Q065"
+        ],
+        [
+          "脂肪肝",
+          "Q076"
+        ]
+      ]
+    },
+    {
+      "id": "T066",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '空腹血糖' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "糖尿病",
+          "Q011"
+        ]
+      ]
+    },
+    {
+      "id": "T067",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '奥美拉唑' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "胃溃疡",
+          "Q035"
+        ],
+        [
+          "胃炎",
+          "Q024"
+        ]
+      ]
+    },
+    {
+      "id": "T068",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '阿莫西林' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝",
+          "Q045"
+        ],
+        [
+          "胃溃疡",
+          "Q033"
+        ]
+      ]
+    },
+    {
+      "id": "T069",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '维生素C' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝",
+          "Q044"
+        ],
+        [
+          "高血压",
+          "Q004"
+        ]
+      ]
+    },
+    {
+      "id": "T070",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '秋水仙碱' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "痛风",
+          "Q120"
+        ]
+      ]
+    },
+    {
+      "id": "T071",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '干扰素' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q052|Q054|Q059"
+        ]
+      ]
+    },
+    {
+      "id": "T072",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '阿司匹林' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑梗死",
+          "Q091"
+        ]
+      ]
+    },
+    {
+      "id": "T073",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '卡托普利' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑梗死",
+          "Q091"
+        ]
+      ]
+    },
+    {
+      "id": "T074",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '丙戊酸钠' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "癫痫",
+          "Q087"
+        ]
+      ]
+    },
+    {
+      "id": "T075",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '癫痫' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑梗死",
+          "Q092|Q099"
+        ]
+      ]
+    },
+    {
+      "id": "T076",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '高血压' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑梗死",
+          "Q093|Q094|Q097|Q100"
+        ]
+      ]
+    },
+    {
+      "id": "T077",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '脂肪肝' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝",
+          "Q041"
+        ]
+      ]
+    },
+    {
+      "id": "T078",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '糖尿病' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q051"
+        ],
+        [
+          "肝硬化",
+          "Q066"
+        ],
+        [
+          "脑梗死",
+          "Q093|Q097"
+        ],
+        [
+          "高血压",
+          "Q006"
+        ]
+      ]
+    },
+    {
+      "id": "T079",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '肝硬化' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q056|Q059"
+        ]
+      ]
+    },
+    {
+      "id": "T080",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '十二指肠溃疡' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "胃炎",
+          "Q025|Q027"
+        ]
+      ]
+    },
+    {
+      "id": "T081",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T082",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '胃炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "上腹疼痛",
+          "Q021"
+        ],
+        [
+          "上腹饱胀隐疼",
+          "Q029"
+        ],
+        [
+          "反酸",
+          "Q028"
+        ],
+        [
+          "后背疼",
+          "Q029"
+        ],
+        [
+          "呃吐",
+          "Q021"
+        ],
+        [
+          "恶心",
+          "Q028"
+        ],
+        [
+          "晕机",
+          "Q021"
+        ],
+        [
+          "暧气",
+          "Q030"
+        ],
+        [
+          "烧心",
+          "Q028"
+        ]
+      ]
+    },
+    {
+      "id": "T083",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T084",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T085",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T086",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '胃溃疡' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "克拉霉素",
+          "Q033|Q035"
+        ],
+        [
+          "复方谷氨酰胺肠溶胶囊",
+          "Q034"
+        ],
+        [
+          "奥美拉唑",
+          "Q035"
+        ],
+        [
+          "氢氧化铝凝胶",
+          "Q035"
+        ],
+        [
+          "葵花胃康灵",
+          "Q031"
+        ],
+        [
+          "阿莫西林",
+          "Q033"
+        ],
+        [
+          "雷贝拉唑钠肠溶胶囊",
+          "Q034"
+        ]
+      ]
+    },
+    {
+      "id": "T087",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '痛风' RETURN t.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "尿素氮",
+          "Q115|Q117"
+        ],
+        [
+          "肾功能",
+          "Q117"
+        ],
+        [
+          "血常规",
+          "Q117"
+        ]
+      ]
+    },
+    {
+      "id": "T088",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T089",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T090",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '发热' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "感冒",
+          "Q107"
+        ]
+      ]
+    },
+    {
+      "id": "T091",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T092",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T093",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '血常规' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "乙肝",
+          "Q043"
+        ],
+        [
+          "感冒",
+          "Q105|Q107"
+        ],
+        [
+          "痛风",
+          "Q117"
+        ]
+      ]
+    },
+    {
+      "id": "T094",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": false,
+      "actual": []
+    },
+    {
+      "id": "T095",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '高血压' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "脑梗死",
+          "Q093|Q094|Q097|Q100"
+        ]
+      ]
+    },
+    {
+      "id": "T096",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '胃镜' RETURN d.name AS name, r.qa_id AS source",
+      "state": "hit",
+      "correct": true,
+      "actual": [
+        [
+          "丙肝",
+          "Q058"
+        ],
+        [
+          "胃溃疡",
+          "Q035|Q037|Q038"
+        ],
+        [
+          "胃炎",
+          "Q025|Q027|Q029"
+        ]
+      ]
+    },
+    {
+      "id": "T097",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '哮喘' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T098",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '肺炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T099",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '肾炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T100",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '水痘' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T101",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '贫血' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T102",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '偏头痛' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T103",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '白内障' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T104",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '鼻炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T105",
+      "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE d.name = '咽炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T106",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE d.name = '近视' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T107",
+      "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE d.name = '胆囊炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T108",
+      "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE d.name = '牙周炎' RETURN t.name AS name, r.qa_id AS source",
+      "state": "empty",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T109",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T110",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T111",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T112",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T113",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T114",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T115",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T116",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T117",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T118",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T119",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    },
+    {
+      "id": "T120",
+      "query": "UNSUPPORTED",
+      "state": "reject",
+      "correct": true,
+      "actual": []
+    }
+  ],
+  "results": {
+    "rule": [
+      {
+        "id": "B001",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '口苦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q042"
+          ]
+        ]
+      },
+      {
+        "id": "B002",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B003",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '烧心' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃炎",
+            "Q028"
+          ]
+        ]
+      },
+      {
+        "id": "B004",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B005",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '氯沙坦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "痛风",
+            "Q116"
+          ]
+        ]
+      },
+      {
+        "id": "B006",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B007",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '护肝片' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "脂肪肝",
+            "Q076"
+          ]
+        ]
+      },
+      {
+        "id": "B008",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B009",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = 'OGTT' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "糖尿病",
+            "Q011"
+          ]
+        ]
+      },
+      {
+        "id": "B010",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B011",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '肝胆B超' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q047"
+          ]
+        ]
+      },
+      {
+        "id": "B012",
+        "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '浅表性胃炎' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃溃疡",
+            "Q034"
+          ]
+        ]
+      },
+      {
+        "id": "B013",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B014",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B015",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B016",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B017",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B018",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B019",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B020",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B021",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B022",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B023",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B024",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      }
+    ],
+    "aligned": [
+      {
+        "id": "B001",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '口苦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q042"
+          ]
+        ]
+      },
+      {
+        "id": "B002",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B003",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '烧心' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃炎",
+            "Q028"
+          ]
+        ]
+      },
+      {
+        "id": "B004",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B005",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '氯沙坦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "痛风",
+            "Q116"
+          ]
+        ]
+      },
+      {
+        "id": "B006",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B007",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '护肝片' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "脂肪肝",
+            "Q076"
+          ]
+        ]
+      },
+      {
+        "id": "B008",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B009",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = 'OGTT' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "糖尿病",
+            "Q011"
+          ]
+        ]
+      },
+      {
+        "id": "B010",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B011",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '肝胆B超' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q047"
+          ]
+        ]
+      },
+      {
+        "id": "B012",
+        "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '浅表性胃炎' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃溃疡",
+            "Q034"
+          ]
+        ]
+      },
+      {
+        "id": "B013",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B014",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B015",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B016",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B017",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B018",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": false,
+        "actual": []
+      },
+      {
+        "id": "B019",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B020",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B021",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B022",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B023",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B024",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      }
+    ],
+    "vocab": [
+      {
+        "id": "B001",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '口苦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q042"
+          ]
+        ]
+      },
+      {
+        "id": "B002",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '腹痛' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃溃疡",
+            "Q031"
+          ]
+        ]
+      },
+      {
+        "id": "B003",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '烧心' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃炎",
+            "Q028"
+          ]
+        ]
+      },
+      {
+        "id": "B004",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '四肢抽搐' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "癫痫",
+            "Q088"
+          ]
+        ]
+      },
+      {
+        "id": "B005",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '氯沙坦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "痛风",
+            "Q116"
+          ]
+        ]
+      },
+      {
+        "id": "B006",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '卡马西平' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "脑梗死",
+            "Q099"
+          ]
+        ]
+      },
+      {
+        "id": "B007",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '护肝片' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "脂肪肝",
+            "Q076"
+          ]
+        ]
+      },
+      {
+        "id": "B008",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '双黄连胶囊' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "感冒",
+            "Q104"
+          ]
+        ]
+      },
+      {
+        "id": "B009",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = 'OGTT' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "糖尿病",
+            "Q011"
+          ]
+        ]
+      },
+      {
+        "id": "B010",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '胸片' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "感冒",
+            "Q107"
+          ]
+        ]
+      },
+      {
+        "id": "B011",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '肝胆B超' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q047"
+          ]
+        ]
+      },
+      {
+        "id": "B012",
+        "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '浅表性胃炎' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃溃疡",
+            "Q034"
+          ]
+        ]
+      },
+      {
+        "id": "B013",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '耳鸣' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B014",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '皮疹' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B015",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '布洛芬' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B016",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '二甲双胍' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B017",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '心电图' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B018",
+        "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '贫血' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B019",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B020",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B021",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B022",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B023",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B024",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      }
+    ],
+    "schema": [
+      {
+        "id": "B001",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '口苦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q042"
+          ]
+        ]
+      },
+      {
+        "id": "B002",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '腹痛' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃溃疡",
+            "Q031"
+          ]
+        ]
+      },
+      {
+        "id": "B003",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '烧心' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃炎",
+            "Q028"
+          ]
+        ]
+      },
+      {
+        "id": "B004",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '四肢抽搐' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "癫痫",
+            "Q088"
+          ]
+        ]
+      },
+      {
+        "id": "B005",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '氯沙坦' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "痛风",
+            "Q116"
+          ]
+        ]
+      },
+      {
+        "id": "B006",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '卡马西平' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "脑梗死",
+            "Q099"
+          ]
+        ]
+      },
+      {
+        "id": "B007",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '护肝片' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "脂肪肝",
+            "Q076"
+          ]
+        ]
+      },
+      {
+        "id": "B008",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '双黄连胶囊' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "感冒",
+            "Q104"
+          ]
+        ]
+      },
+      {
+        "id": "B009",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = 'OGTT' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "糖尿病",
+            "Q011"
+          ]
+        ]
+      },
+      {
+        "id": "B010",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '胸片' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "感冒",
+            "Q107"
+          ]
+        ]
+      },
+      {
+        "id": "B011",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '肝胆B超' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "乙肝",
+            "Q047"
+          ]
+        ]
+      },
+      {
+        "id": "B012",
+        "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '浅表性胃炎' RETURN d.name AS name, r.qa_id AS source",
+        "state": "hit",
+        "correct": true,
+        "actual": [
+          [
+            "胃溃疡",
+            "Q034"
+          ]
+        ]
+      },
+      {
+        "id": "B013",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '耳鸣' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B014",
+        "query": "MATCH (d:Disease)-[r:HAS_SYMPTOM]->(t:Symptom) WHERE t.name = '皮疹' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B015",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '布洛芬' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B016",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_DRUG]->(t:Drug) WHERE t.name = '二甲双胍' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B017",
+        "query": "MATCH (d:Disease)-[r:MENTIONS_EXAM]->(t:Examination) WHERE t.name = '心电图' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B018",
+        "query": "MATCH (d:Disease)-[r:ASSOCIATED_WITH]->(t:Disease) WHERE t.name = '贫血' RETURN d.name AS name, r.qa_id AS source",
+        "state": "empty",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B019",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B020",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B021",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B022",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B023",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      },
+      {
+        "id": "B024",
+        "query": "UNSUPPORTED",
+        "state": "reject",
+        "correct": true,
+        "actual": []
+      }
+    ]
+  }
+}

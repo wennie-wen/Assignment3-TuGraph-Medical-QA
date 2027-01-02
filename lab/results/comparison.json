@@ -1,0 +1,167 @@
+{
+  "rule": {
+    "all": {
+      "n": 120,
+      "correct": 110,
+      "strict": 110,
+      "hit": 80,
+      "empty": 18,
+      "reject": 22
+    },
+    "forward": {
+      "n": 48,
+      "correct": 48,
+      "strict": 48,
+      "hit": 42,
+      "empty": 6
+    },
+    "reverse": {
+      "n": 32,
+      "correct": 32,
+      "strict": 32,
+      "hit": 32
+    },
+    "paraphrase": {
+      "n": 16,
+      "correct": 6,
+      "strict": 6,
+      "reject": 10,
+      "hit": 6
+    },
+    "absent": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "empty": 12
+    },
+    "unsupported": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "reject": 12
+    }
+  },
+  "blind": {
+    "all": {
+      "n": 120,
+      "correct": 12,
+      "strict": 12,
+      "blocked": 108,
+      "reject": 12
+    },
+    "forward": {
+      "n": 48,
+      "correct": 0,
+      "strict": 0,
+      "blocked": 48
+    },
+    "reverse": {
+      "n": 32,
+      "correct": 0,
+      "strict": 0,
+      "blocked": 32
+    },
+    "paraphrase": {
+      "n": 16,
+      "correct": 0,
+      "strict": 0,
+      "blocked": 16
+    },
+    "absent": {
+      "n": 12,
+      "correct": 0,
+      "strict": 0,
+      "blocked": 12
+    },
+    "unsupported": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "reject": 12
+    }
+  },
+  "vocab": {
+    "all": {
+      "n": 120,
+      "correct": 120,
+      "strict": 120,
+      "hit": 89,
+      "empty": 19,
+      "reject": 12
+    },
+    "forward": {
+      "n": 48,
+      "correct": 48,
+      "strict": 48,
+      "hit": 42,
+      "empty": 6
+    },
+    "reverse": {
+      "n": 32,
+      "correct": 32,
+      "strict": 32,
+      "hit": 32
+    },
+    "paraphrase": {
+      "n": 16,
+      "correct": 16,
+      "strict": 16,
+      "hit": 15,
+      "empty": 1
+    },
+    "absent": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "empty": 12
+    },
+    "unsupported": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "reject": 12
+    }
+  },
+  "schema": {
+    "all": {
+      "n": 120,
+      "correct": 120,
+      "strict": 120,
+      "hit": 89,
+      "empty": 19,
+      "reject": 12
+    },
+    "forward": {
+      "n": 48,
+      "correct": 48,
+      "strict": 48,
+      "hit": 42,
+      "empty": 6
+    },
+    "reverse": {
+      "n": 32,
+      "correct": 32,
+      "strict": 32,
+      "hit": 32
+    },
+    "paraphrase": {
+      "n": 16,
+      "correct": 16,
+      "strict": 16,
+      "hit": 15,
+      "empty": 1
+    },
+    "absent": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "empty": 12
+    },
+    "unsupported": {
+      "n": 12,
+      "correct": 12,
+      "strict": 12,
+      "reject": 12
+    }
+  }
+}

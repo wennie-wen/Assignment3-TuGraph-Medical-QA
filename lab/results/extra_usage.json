@@ -1,0 +1,16 @@
+{
+  "vocab": {
+    "model": [
+      "deepseek-flash"
+    ],
+    "batches": 3,
+    "tokens": 2284
+  },
+  "schema": {
+    "model": [
+      "deepseek-flash"
+    ],
+    "batches": 3,
+    "tokens": 2431
+  }
+}

@@ -1,0 +1,1304 @@
+[
+  {
+    "topic": "丙肝",
+    "type": "D",
+    "target": "糖尿病",
+    "qa_id": "Q051",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "D",
+    "target": "肝硬化",
+    "qa_id": "Q056|Q059",
+    "support": 2
+  },
+  {
+    "topic": "丙肝",
+    "type": "E",
+    "target": "乙丙肝抗体",
+    "qa_id": "Q058",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "E",
+    "target": "肝功能",
+    "qa_id": "Q053",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "E",
+    "target": "胃镜",
+    "qa_id": "Q058",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "E",
+    "target": "胆红素指标",
+    "qa_id": "Q053",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "E",
+    "target": "转氨酶",
+    "qa_id": "Q053",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "M",
+    "target": "干扰素",
+    "qa_id": "Q052|Q054|Q059",
+    "support": 3
+  },
+  {
+    "topic": "丙肝",
+    "type": "M",
+    "target": "木苏丸",
+    "qa_id": "Q056",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "M",
+    "target": "病毒唑",
+    "qa_id": "Q055",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "M",
+    "target": "肝宁",
+    "qa_id": "Q056",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "M",
+    "target": "肝泰乐",
+    "qa_id": "Q056",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "S",
+    "target": "乏力",
+    "qa_id": "Q053",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "S",
+    "target": "恶心",
+    "qa_id": "Q053",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "S",
+    "target": "浑身无力",
+    "qa_id": "Q052",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "S",
+    "target": "特别痛",
+    "qa_id": "Q052",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "S",
+    "target": "胸腔积液",
+    "qa_id": "Q060",
+    "support": 1
+  },
+  {
+    "topic": "丙肝",
+    "type": "S",
+    "target": "脾大",
+    "qa_id": "Q059",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "D",
+    "target": "脂肪肝",
+    "qa_id": "Q041",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝e抗体",
+    "qa_id": "Q050",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝e抗原",
+    "qa_id": "Q050",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝五项",
+    "qa_id": "Q047|Q048|Q049",
+    "support": 3
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝核心抗体",
+    "qa_id": "Q050",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝病毒定量",
+    "qa_id": "Q047",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝表面抗体",
+    "qa_id": "Q049|Q050",
+    "support": 2
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "乙肝表面抗原",
+    "qa_id": "Q050",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "抗HBcIgG",
+    "qa_id": "Q050",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "抗HBcIgM",
+    "qa_id": "Q050",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "肝功能",
+    "qa_id": "Q043|Q044|Q046|Q047",
+    "support": 4
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "肝胆B超",
+    "qa_id": "Q047",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "胸部CT",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "E",
+    "target": "血常规",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "乙肝疫苗",
+    "qa_id": "Q049",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "复方氨酚烷胺片",
+    "qa_id": "Q045",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "复方维生素B",
+    "qa_id": "Q044",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "愈美胶囊",
+    "qa_id": "Q045",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "清肝利胆胶囊",
+    "qa_id": "Q046",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "甘利欣",
+    "qa_id": "Q046",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "维生素C",
+    "qa_id": "Q044",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "肌苷片",
+    "qa_id": "Q044",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "肝炎灵",
+    "qa_id": "Q046",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "蜜炼川贝枇杷膏",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "M",
+    "target": "阿莫西林",
+    "qa_id": "Q045",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "乏力",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "口干",
+    "qa_id": "Q042",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "口苦",
+    "qa_id": "Q042",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "吃不下饭",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "嗓子老有痰",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "恶心",
+    "qa_id": "Q043",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "腹部有时有点痛",
+    "qa_id": "Q042",
+    "support": 1
+  },
+  {
+    "topic": "乙肝",
+    "type": "S",
+    "target": "舌燥",
+    "qa_id": "Q042",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "E",
+    "target": "胸片",
+    "qa_id": "Q107",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "E",
+    "target": "血常规",
+    "qa_id": "Q105|Q107",
+    "support": 2
+  },
+  {
+    "topic": "感冒",
+    "type": "M",
+    "target": "二陈丸",
+    "qa_id": "Q101",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "M",
+    "target": "双黄连胶囊",
+    "qa_id": "Q104",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "M",
+    "target": "复方氨酚烷胺胶囊",
+    "qa_id": "Q104",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "M",
+    "target": "感冒清热颗粒",
+    "qa_id": "Q105",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "M",
+    "target": "杏苏散",
+    "qa_id": "Q101",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "M",
+    "target": "清开灵软胶囊",
+    "qa_id": "Q104",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "全身都是冷汗",
+    "qa_id": "Q103",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "发热",
+    "qa_id": "Q107",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "咳嗽",
+    "qa_id": "Q108",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "咳嗽白痰",
+    "qa_id": "Q101",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "嗓子不舒服",
+    "qa_id": "Q108",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "头痛",
+    "qa_id": "Q102",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "浑身无力",
+    "qa_id": "Q107",
+    "support": 1
+  },
+  {
+    "topic": "感冒",
+    "type": "S",
+    "target": "特别冷",
+    "qa_id": "Q107",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "E",
+    "target": "尿素氮",
+    "qa_id": "Q115|Q117",
+    "support": 2
+  },
+  {
+    "topic": "痛风",
+    "type": "E",
+    "target": "肾功能",
+    "qa_id": "Q117",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "E",
+    "target": "血常规",
+    "qa_id": "Q117",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "M",
+    "target": "四妙丸",
+    "qa_id": "Q118",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "M",
+    "target": "氯沙坦",
+    "qa_id": "Q116",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "M",
+    "target": "碳酸氢钠片",
+    "qa_id": "Q115",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "M",
+    "target": "秋水仙碱",
+    "qa_id": "Q120",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "S",
+    "target": "关节畸形",
+    "qa_id": "Q119",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "S",
+    "target": "关节痛",
+    "qa_id": "Q117|Q119|Q120",
+    "support": 3
+  },
+  {
+    "topic": "痛风",
+    "type": "S",
+    "target": "红肿",
+    "qa_id": "Q118",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "S",
+    "target": "膝关节痛",
+    "qa_id": "Q118",
+    "support": 1
+  },
+  {
+    "topic": "痛风",
+    "type": "S",
+    "target": "骨关节疼痛",
+    "qa_id": "Q115",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "E",
+    "target": "脑电图",
+    "qa_id": "Q086",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "E",
+    "target": "脑部CT",
+    "qa_id": "Q086",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "M",
+    "target": "丙戊酸钠",
+    "qa_id": "Q087",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "S",
+    "target": "剧烈的疼",
+    "qa_id": "Q081",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "S",
+    "target": "口吐白沫",
+    "qa_id": "Q088",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "S",
+    "target": "四肢抽搐",
+    "qa_id": "Q088",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "S",
+    "target": "干呕",
+    "qa_id": "Q081",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "S",
+    "target": "爆裂样痛",
+    "qa_id": "Q081",
+    "support": 1
+  },
+  {
+    "topic": "癫痫",
+    "type": "S",
+    "target": "胀痛",
+    "qa_id": "Q081",
+    "support": 1
+  },
+  {
+    "topic": "糖尿病",
+    "type": "E",
+    "target": "OGTT",
+    "qa_id": "Q011",
+    "support": 1
+  },
+  {
+    "topic": "糖尿病",
+    "type": "E",
+    "target": "空腹血糖",
+    "qa_id": "Q011",
+    "support": 1
+  },
+  {
+    "topic": "糖尿病",
+    "type": "E",
+    "target": "糖化血红蛋白",
+    "qa_id": "Q011",
+    "support": 1
+  },
+  {
+    "topic": "糖尿病",
+    "type": "S",
+    "target": "口渴",
+    "qa_id": "Q017",
+    "support": 1
+  },
+  {
+    "topic": "糖尿病",
+    "type": "S",
+    "target": "睡眠不好",
+    "qa_id": "Q013",
+    "support": 1
+  },
+  {
+    "topic": "糖尿病",
+    "type": "S",
+    "target": "脚痛",
+    "qa_id": "Q013",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "D",
+    "target": "糖尿病",
+    "qa_id": "Q066",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "E",
+    "target": "B超",
+    "qa_id": "Q065",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "E",
+    "target": "肝功能",
+    "qa_id": "Q065",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "E",
+    "target": "转氨酶",
+    "qa_id": "Q062|Q064|Q066",
+    "support": 3
+  },
+  {
+    "topic": "肝硬化",
+    "type": "E",
+    "target": "转肽酶",
+    "qa_id": "Q064",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "M",
+    "target": "体恒健养肝片",
+    "qa_id": "Q066",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "M",
+    "target": "肝泰胶囊",
+    "qa_id": "Q064",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "S",
+    "target": "头晕",
+    "qa_id": "Q061",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "S",
+    "target": "恶心",
+    "qa_id": "Q061",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "S",
+    "target": "瘦了许多",
+    "qa_id": "Q061",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "S",
+    "target": "肝部一直不舒服",
+    "qa_id": "Q062",
+    "support": 1
+  },
+  {
+    "topic": "肝硬化",
+    "type": "S",
+    "target": "腹水",
+    "qa_id": "Q066|Q067",
+    "support": 2
+  },
+  {
+    "topic": "肝硬化",
+    "type": "S",
+    "target": "腹部很痛",
+    "qa_id": "Q061",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "D",
+    "target": "浅表性胃炎",
+    "qa_id": "Q034",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "E",
+    "target": "幽门螺杆菌抗体",
+    "qa_id": "Q039",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "E",
+    "target": "胃镜",
+    "qa_id": "Q035|Q037|Q038",
+    "support": 3
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "克拉霉素",
+    "qa_id": "Q033|Q035",
+    "support": 2
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "复方谷氨酰胺肠溶胶囊",
+    "qa_id": "Q034",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "奥美拉唑",
+    "qa_id": "Q035",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "氢氧化铝凝胶",
+    "qa_id": "Q035",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "葵花胃康灵",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "阿莫西林",
+    "qa_id": "Q033",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "M",
+    "target": "雷贝拉唑钠肠溶胶囊",
+    "qa_id": "Q034",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "上腹还是胀",
+    "qa_id": "Q036",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "反酸",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "嗳气",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "干呕",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "很胀",
+    "qa_id": "Q035",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "恶心",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "肚胀",
+    "qa_id": "Q036",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "腹痛",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃溃疡",
+    "type": "S",
+    "target": "餐后半小时疼痛",
+    "qa_id": "Q031",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "D",
+    "target": "十二指肠溃疡",
+    "qa_id": "Q025|Q027",
+    "support": 2
+  },
+  {
+    "topic": "胃炎",
+    "type": "D",
+    "target": "十二指肠炎",
+    "qa_id": "Q029",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "D",
+    "target": "反流性食道炎",
+    "qa_id": "Q024",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "D",
+    "target": "胃角肿瘤",
+    "qa_id": "Q023",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "E",
+    "target": "肠镜",
+    "qa_id": "Q022",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "E",
+    "target": "胃镜",
+    "qa_id": "Q025|Q027|Q029",
+    "support": 3
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "兰索拉唑",
+    "qa_id": "Q026",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "奥美拉唑",
+    "qa_id": "Q024",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "新癀片",
+    "qa_id": "Q026",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "肠炎宁片",
+    "qa_id": "Q022",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "胃复春",
+    "qa_id": "Q026",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "荆花胃康灵",
+    "qa_id": "Q026",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "莫沙必利分散片",
+    "qa_id": "Q029",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "诺氟沙星胶囊",
+    "qa_id": "Q022",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "迈之灵",
+    "qa_id": "Q026",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "雷贝拉唑肠溶胶囊",
+    "qa_id": "Q029",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "M",
+    "target": "黄连素",
+    "qa_id": "Q022",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "上腹疼痛",
+    "qa_id": "Q021",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "上腹饱胀隐疼",
+    "qa_id": "Q029",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "反酸",
+    "qa_id": "Q028",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "后背疼",
+    "qa_id": "Q029",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "呃吐",
+    "qa_id": "Q021",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "恶心",
+    "qa_id": "Q028",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "晕机",
+    "qa_id": "Q021",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "暧气",
+    "qa_id": "Q030",
+    "support": 1
+  },
+  {
+    "topic": "胃炎",
+    "type": "S",
+    "target": "烧心",
+    "qa_id": "Q028",
+    "support": 1
+  },
+  {
+    "topic": "脂肪肝",
+    "type": "E",
+    "target": "B超",
+    "qa_id": "Q076",
+    "support": 1
+  },
+  {
+    "topic": "脂肪肝",
+    "type": "M",
+    "target": "护肝片",
+    "qa_id": "Q076",
+    "support": 1
+  },
+  {
+    "topic": "脂肪肝",
+    "type": "S",
+    "target": "乏力",
+    "qa_id": "Q079",
+    "support": 1
+  },
+  {
+    "topic": "脂肪肝",
+    "type": "S",
+    "target": "反应迟钝",
+    "qa_id": "Q079",
+    "support": 1
+  },
+  {
+    "topic": "脂肪肝",
+    "type": "S",
+    "target": "恶心油腻",
+    "qa_id": "Q079",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "D",
+    "target": "癫痫",
+    "qa_id": "Q092|Q099",
+    "support": 2
+  },
+  {
+    "topic": "脑梗死",
+    "type": "D",
+    "target": "糖尿病",
+    "qa_id": "Q093|Q097",
+    "support": 2
+  },
+  {
+    "topic": "脑梗死",
+    "type": "D",
+    "target": "高血压",
+    "qa_id": "Q093|Q094|Q097|Q100",
+    "support": 4
+  },
+  {
+    "topic": "脑梗死",
+    "type": "E",
+    "target": "脑部CT",
+    "qa_id": "Q098",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "M",
+    "target": "卡托普利",
+    "qa_id": "Q091",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "M",
+    "target": "卡马西平",
+    "qa_id": "Q099",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "M",
+    "target": "心脑打通胶囊",
+    "qa_id": "Q091",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "M",
+    "target": "甘露醇",
+    "qa_id": "Q091",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "M",
+    "target": "阿司匹林",
+    "qa_id": "Q091",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "S",
+    "target": "晕倒",
+    "qa_id": "Q100",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "S",
+    "target": "答话老是说不清楚",
+    "qa_id": "Q099",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "S",
+    "target": "脑袋神经疼",
+    "qa_id": "Q095",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "S",
+    "target": "腿脚不方便",
+    "qa_id": "Q100",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "S",
+    "target": "语言障碍",
+    "qa_id": "Q099",
+    "support": 1
+  },
+  {
+    "topic": "脑梗死",
+    "type": "S",
+    "target": "走路不稳",
+    "qa_id": "Q100",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "D",
+    "target": "糖尿病",
+    "qa_id": "Q006",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "E",
+    "target": "肝肾功能",
+    "qa_id": "Q008",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "E",
+    "target": "血压测定",
+    "qa_id": "Q002|Q003|Q008",
+    "support": 3
+  },
+  {
+    "topic": "高血压",
+    "type": "E",
+    "target": "血糖",
+    "qa_id": "Q008",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "E",
+    "target": "血脂",
+    "qa_id": "Q008",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "E",
+    "target": "高血压四项",
+    "qa_id": "Q007",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "M",
+    "target": "甘舒林R",
+    "qa_id": "Q006",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "M",
+    "target": "硝苯地平缓释片",
+    "qa_id": "Q006",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "M",
+    "target": "维生素C",
+    "qa_id": "Q004",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "M",
+    "target": "胰岛素",
+    "qa_id": "Q006",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "S",
+    "target": "头晕",
+    "qa_id": "Q001|Q002",
+    "support": 2
+  },
+  {
+    "topic": "高血压",
+    "type": "S",
+    "target": "头晕目眩",
+    "qa_id": "Q003",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "S",
+    "target": "恶心",
+    "qa_id": "Q001",
+    "support": 1
+  },
+  {
+    "topic": "高血压",
+    "type": "S",
+    "target": "眼皮水肿",
+    "qa_id": "Q009",
+    "support": 1
+  }
+]

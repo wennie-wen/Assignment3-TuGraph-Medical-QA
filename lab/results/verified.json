@@ -1,0 +1,24 @@
+{
+  "nodes": 167,
+  "edges": 186,
+  "properties": "PASS",
+  "types": {
+    "Symptom": 62,
+    "HAS_SYMPTOM": 73,
+    "Drug": 54,
+    "MENTIONS_DRUG": 57,
+    "Examination": 34,
+    "MENTIONS_EXAM": 43,
+    "Disease": 17,
+    "ASSOCIATED_WITH": 13
+  },
+  "traced": 216,
+  "coverage": 82,
+  "total": 120,
+  "checked": {
+    "S": 186,
+    "C": 216,
+    "N": 167,
+    "T": 186
+  }
+}
